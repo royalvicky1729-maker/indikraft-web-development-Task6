@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ShopEase - Your Style Hub</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #f9f9f9;
+      color: #333;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #222;
+      color: white;
+      padding: 1rem 2rem;
+      position: relative;
+    }
+
+    nav h1 {
+      font-size: 1.5rem;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 1rem;
+    }
+
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    #menu-toggle {
+      display: none;
+      background: none;
+      border: none;
+      font-size: 1.5rem;
+      color: white;
+      cursor: pointer;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 4rem 2rem;
+      background: linear-gradient(to right, #ff6a00, #ee0979);
+      color: white;
+    }
+
+    .hero h2 {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      margin-bottom: 2rem;
+    }
+
+    .cta-btn {
+      background: white;
+      color: #ee0979;
+      padding: 0.75rem 1.5rem;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .cta-btn:hover {
+      background: #fff3f7;
+    }
+
+    .features {
+      padding: 2rem;
+      text-align: center;
+    }
+
+    .features h3 {
+      font-size: 2rem;
+      margin-bottom: 2rem;
+    }
+
+    .product-grid {
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      flex-wrap: wrap;
+    }
+
+    .product-card {
+      background: white;
+      padding: 1rem;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      width: 200px;
+      transition: transform 0.3s;
+    }
+
+    .product-card:hover {
+      transform: scale(1.05);
+    }
+
+    .product-card img {
+      width: 100%;
+      border-radius: 5px;
+      margin-bottom: 0.5rem;
+    }
+
+    .product-card h4 {
+      margin-bottom: 0.3rem;
+    }
+
+    .newsletter {
+      background: #eee;
+      padding: 2rem;
+      text-align: center;
+    }
+
+    .newsletter input {
+      padding: 0.5rem;
+      width: 250px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      margin-right: 0.5rem;
+    }
+
+    .newsletter button {
+      padding: 0.5rem 1rem;
+      background: #ee0979;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 768px) {
+      nav ul {
+        display: none;
+        flex-direction: column;
+        background: #333;
+        position: absolute;
+        top: 60px;
+        right: 0;
+        padding: 1rem;
+        border-radius: 5px;
+      }
+
+      nav ul.show {
+        display: flex;
+      }
+
+      #menu-toggle {
+        display: block;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <h1>Royal Shop</h1>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <button id="menu-toggle">☰</button>
+    </nav>
+    <section class="hero">
+      <h2>Upgrade Your Style</h2>
+      <p>Discover the latest fashion trends at unbeatable prices.</p>
+      <a href="#" class="cta-btn">Shop Now</a>
+    </section>
+  </header>
+
+  <main>
+    <section class="features">
+      <h3>Featured Products</h3>
+      <div class="product-grid">
+        <div class="product-card">
+          <img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSNoxgMmw0FWmrNuvx5DN9XMDVF7CjRxo6cklbHTr9B3Ndx4oYyl15UU0uveaaLYVkC74DlRaMYQcHRLxAV39ouH9047_cK5RM1cNORLb5DQx-I5KvLGxyg6A" alt="Stylish Jacket" />
+          <h4>Stylish Jacket</h4>
+          <p>₹1,999</p>
+        </div>
+        <div class="product-card">
+          <img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRdhfxuiTMHz1QroiYdShTqfRCUzx2bMGiA_4Qp_H4gZSD2C5oossJ_iRawCwCAvPgJhMRbbL6ohuJdmZUEXCIDHYcK0fyd_GuDMtBl7tWa7zZSPqPDYYUd" alt="Casual Sneakers" />
+          <h4>Casual Sneakers</h4>
+          <p>₹2,499</p>
+        </div>
+        <div class="product-card">
+          <img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQvlta2cP7LPcLGYdepPVHYxoQCC1-m3kMtQXa4oXgdAnSCx1-e0q-J-MtEA2WlKQ9BNxmXEHP9Xm4hrZDhfEPgeM-Efev7P7l3M7wpAzLQ1ET0de2V57HK5A" alt="Denim Jeans" />
+          <h4>Denim Jeans</h4>
+          <p>₹1,299</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="newsletter">
+      <h3>Stay Updated</h3>
+      <p>Subscribe to get exclusive offers and updates.</p>
+      <input type="email" placeholder="Enter your email" />
+      <button onclick="subscribe()">Subscribe</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 ShopEase. All rights reserved.</p>
+  </footer>
+
+  <script>
+    function subscribe() {
+      const email = document.querySelector('.newsletter input').value;
+      if (email) {
+        alert("Thanks for subscribing, " + email + "!");
+      } else {
+        alert("Please enter a valid email.");
+      }
+    }
+
+    document.getElementById("menu-toggle").addEventListener("click", () => {
+      document.querySelector("nav ul").classList.toggle("show");
+    });
+  </script>
+</body>
+</html>
